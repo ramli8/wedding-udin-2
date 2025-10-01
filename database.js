@@ -1,5 +1,5 @@
 // Konfigurasi JSONBin.io
-const BIN_ID = '68ce47d743b1c97be948ee7a'; // Ganti dengan Bin ID Anda
+const BIN_ID = '68dcbfc2ae596e708f01fc2d'; // Ganti dengan Bin ID Anda
 const API_KEY = '$2a$10$onECWqbL1UqUo0Ch6rvIA.SH8SMcrtPiy0cdf6vk.RunPIy005lhi'; // Ganti dengan Secret API Key Anda
 
 // URL API JSONBin.io
